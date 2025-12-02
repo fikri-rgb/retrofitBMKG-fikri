@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E3F2FD">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:padding="16dp"
+        android:layout_height="wrap_content">
+
+        <!-- HEADER BIRU BMKG -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="22dp"
+            android:background="#007BFF"
+            android:orientation="vertical"
+            android:gravity="center_vertical"
+            android:elevation="8dp"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:id="@+id/tvLokasi"
+                android:text="Kemayoran"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <!-- SUHU + ICON -->
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:paddingTop="12dp">
+
+                <TextView
+                    android:text="☁"
+                    android:textSize="52sp"
+                    android:textColor="#FFFFFF"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/tvSuhu"
+                    android:text="28°"
+                    android:textSize="56sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:layout_marginLeft="16dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvCuaca"
+                android:text="Berawan"
+                android:textSize="20sp"
+                android:textColor="#BBDEFB"
+                android:paddingTop="6dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+
+        <!-- Judul Jam-jaman -->
+        <TextView
+            android:text="Prakiraan Per Jam"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:paddingBottom="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Horizontal List -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvJam"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:paddingTop="8dp" />
+
+
+        <!-- Judul Harian -->
+        <TextView
+            android:id="@+id/tvDailyTitle"
+            android:layout_marginTop="20dp"
+            android:text="Prakiraan 5 Hari"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- Daily Forecast List -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvDaily"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:paddingTop="8dp" />
+
+    </LinearLayout>
+
+</ScrollView>
